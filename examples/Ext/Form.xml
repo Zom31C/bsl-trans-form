@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Новый заказ</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1" />
+	<ChildItems>
+		<UsualGroup name="Шапка" id="1">
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ШапкаРасширеннаяПодсказка" id="2" />
+			<ChildItems>
+				<InputField name="Покупатель" id="3">
+					<DataPath>Покупатель</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Покупатель</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПокупательКонтекстноеМеню" id="4" />
+					<ExtendedTooltip name="ПокупательРасширеннаяПодсказка" id="5" />
+				</InputField>
+				<CheckBoxField name="Доставка" id="6">
+					<DataPath>Доставка</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доставка</v8:content>
+						</v8:item>
+					</Title>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ДоставкаКонтекстноеМеню" id="7" />
+					<ExtendedTooltip name="ДоставкаРасширеннаяПодсказка" id="8" />
+					<Events>
+						<Event name="OnChange">ДоставкаПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Товары" id="9">
+			<DataPath>Товары</DataPath>
+			<RowFilter xsi:nil="true" />
+			<ContextMenu name="ТоварыКонтекстноеМеню" id="10" />
+			<AutoCommandBar name="ТоварыКоманднаяПанель" id="11" />
+			<ExtendedTooltip name="ТоварыРасширеннаяПодсказка" id="12" />
+			<SearchStringAddition name="ТоварыСтрокаПоиска" id="13">
+				<AdditionSource>
+					<Item>Товары</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыСтрокаПоискаКонтекстноеМеню" id="14" />
+				<ExtendedTooltip name="ТоварыСтрокаПоискаРасширеннаяПодсказка" id="15" />
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТоварыСостояниеПросмотра" id="16">
+				<AdditionSource>
+					<Item>Товары</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыСостояниеПросмотраКонтекстноеМеню" id="17" />
+				<ExtendedTooltip name="ТоварыСостояниеПросмотраРасширеннаяПодсказка" id="18" />
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТоварыУправлениеПоиском" id="19">
+				<AdditionSource>
+					<Item>Товары</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыУправлениеПоискомКонтекстноеМеню" id="20" />
+				<ExtendedTooltip name="ТоварыУправлениеПоискомРасширеннаяПодсказка" id="21" />
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТоварыТовар" id="22">
+					<DataPath>Товары.Товар</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товар</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ТоварыТоварКонтекстноеМеню" id="23" />
+					<ExtendedTooltip name="ТоварыТоварРасширеннаяПодсказка" id="24" />
+				</InputField>
+				<InputField name="ТоварыСумма" id="25">
+					<DataPath>Товары.Сумма</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ТоварыСуммаКонтекстноеМеню" id="26" />
+					<ExtendedTooltip name="ТоварыСуммаРасширеннаяПодсказка" id="27" />
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Button name="Итог" id="28">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.Рассчитать</CommandName>
+			<ExtendedTooltip name="ИтогРасширеннаяПодсказка" id="29" />
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Покупатель" id="1">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>120</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Доставка" id="2">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Товары" id="3">
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Товар" id="1">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Сумма" id="2">
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Рассчитать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитать итог</v8:content>
+				</v8:item>
+			</Title>
+			<Action>РассчитатьИтог</Action>
+		</Command>
+	</Commands>
+</Form>

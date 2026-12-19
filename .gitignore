@@ -1,0 +1,11 @@
+.state3/
+.venv/
+.cache/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+out/
+dist/
+*.pyc

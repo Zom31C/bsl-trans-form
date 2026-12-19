@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bsl-trans-form"
+version = "0.2.0"
+description = "Управляемые формы 1С. Преобразование между Ext/Form.xml и процедурой BSL"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Anton M." }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Zom31C/bsl-trans-form"
+
+[project.scripts]
+bsl-trans-form = "bsl_trans_form.__main__:main"
+
+[tool.setuptools]
+packages = ["bsl_trans_form"]
+
+[tool.ruff]
+line-length = 100
